@@ -65,7 +65,7 @@ Same numbers for you and for us, every two weeks
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot-0078D4?style=for-the-badge&logoColor=white)
+![Bing AI Mode](https://img.shields.io/badge/Bing_AI_Mode-0078D4?style=for-the-badge&logoColor=white)
 ![Google AI Overviews](https://img.shields.io/badge/Google_AI_Overviews-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ### Search & Audit
